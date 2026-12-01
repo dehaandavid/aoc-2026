@@ -13,6 +13,7 @@ if __name__ == "__main__":
     l = 3
     n = 1
     for i in range(l):
+        # most = max(m, key=lambda k: m[k])
         most = min(m, key=lambda k: m[k])
         n *= most
         m.pop(most)
