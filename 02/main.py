@@ -27,8 +27,7 @@ class FarmlandRobot:
         # anders stopt het programma eerder en dat scheelt weer distance 1 - zie correct hieronder.
         distance = 1
         for character in self.pattern:
-            distance -= 1
-            distance += data.count(character)*len(self.pattern)
+            distance += data.count(character)*len(self.pattern) - 1
         return distance
 
     def calculate_max_distance_correct(self, data):
